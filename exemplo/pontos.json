@@ -1,0 +1,100 @@
+{
+  "points": [
+    {
+      "formation": "both_net",
+      "shot": "volley",
+      "zone": "net",
+      "won": true
+    },
+    {
+      "formation": "both_net",
+      "shot": "bandeja",
+      "zone": "mid",
+      "won": true
+    },
+    {
+      "formation": "one_up",
+      "shot": "lob",
+      "zone": "back",
+      "won": true
+    },
+    {
+      "formation": "both_back",
+      "shot": "wall",
+      "zone": "glass",
+      "won": false
+    },
+    {
+      "formation": "both_net",
+      "shot": "vibora",
+      "zone": "mid",
+      "won": true
+    },
+    {
+      "formation": "one_up",
+      "shot": "drop",
+      "zone": "net",
+      "won": false
+    },
+    {
+      "formation": "both_net",
+      "shot": "smash",
+      "zone": "net",
+      "won": true
+    },
+    {
+      "formation": "both_back",
+      "shot": "lob",
+      "zone": "back",
+      "won": true
+    },
+    {
+      "formation": "one_up",
+      "shot": "wall",
+      "zone": "glass",
+      "won": true
+    },
+    {
+      "formation": "both_net",
+      "shot": "volley",
+      "zone": "net",
+      "won": false
+    },
+    {
+      "formation": "both_net",
+      "shot": "bandeja",
+      "zone": "mid",
+      "won": true
+    },
+    {
+      "formation": "both_back",
+      "shot": "wall",
+      "zone": "glass",
+      "won": true
+    },
+    {
+      "formation": "one_up",
+      "shot": "lob",
+      "zone": "back",
+      "won": false
+    },
+    {
+      "formation": "both_net",
+      "shot": "vibora",
+      "zone": "mid",
+      "won": false
+    },
+    {
+      "formation": "both_net",
+      "shot": "smash",
+      "zone": "net",
+      "won": true
+    },
+    {
+      "formation": "one_up",
+      "shot": "volley",
+      "zone": "net",
+      "won": true
+    }
+  ]
+}
